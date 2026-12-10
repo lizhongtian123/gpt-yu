@@ -1,5 +1,5 @@
 interface:
-  display_name: "GPT 免责声明腔模仿"
+  display_name: "GPT 语（免责声明腔模仿）"
 
 policy:
   allow_implicit_invocation: false
